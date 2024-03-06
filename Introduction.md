@@ -1,5 +1,3 @@
-# Project Name Kernel
-
 ## Introduction
 
 This project aims to create a baby kernel. Our first hardware-shell interface.
