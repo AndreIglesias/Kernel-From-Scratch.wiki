@@ -1,6 +1,7 @@
-This project aims to create a baby kernel. Our first hardware-shell interface.
+## Introduction
 
-The primary goal is to display "42" on the screen.
+This project aims to create a baby kernel. Our first hardware-shell interface.
+The primary goal is to display "42" on the screen, using the first iteration of our Kernel-From-Scratch.
 
 ### Purpose
 
