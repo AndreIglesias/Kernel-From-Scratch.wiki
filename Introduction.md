@@ -1,5 +1,3 @@
-## Introduction
-
 This project aims to create a baby kernel. Our first hardware-shell interface.
 The primary goal is display "42" on the screen.
 
